@@ -27,5 +27,9 @@ https://diyaagrawal15-collab.github.io/Task-Html-Tailwind-CSS/Profile%20Card/
 
 Button Collection:
 https://diyaagrawal15-collab.github.io/Task-Html-Tailwind-CSS/Button%20Collection/
+
+
+##Author
+Diya Agrawal
 ##Author
 Diya Agrawal
